@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="radiusbackup is a private Radius Manager database backup utility that stores encrypted backups in the operator's authorized Google Drive.">
+  <title>radiusbackup | Database Backups</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="radiusbackup home"><img src="./assets/favicon.svg" alt="" width="30" height="30"><span>radiusbackup</span></a>
+      <nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="./privacy/">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro shell" aria-labelledby="title">
+      <p class="eyebrow">PRIVATE BACKUP UTILITY</p>
+      <h1 id="title">radiusbackup</h1>
+      <p class="lead">Encrypted database backups for Radius Manager.</p>
+      <p class="intro-copy">A privately operated utility for backing up the operator's Radius Manager databases to authorized Google Drive accounts. Scheduled backup jobs run on the operator's servers using n8n, SSH and rclone.</p>
+      <div class="intro-links"><a href="./privacy/">Read the privacy policy <span aria-hidden="true">&#8594;</span></a><a href="mailto:clnfalam@gmail.com">Contact the operator</a></div>
+      <figure class="backup-flow"><img src="./assets/backup-flow.svg" width="920" height="184" alt="Backup flow: an operator-managed database is exported and encrypted on the backup server, then uploaded to an authorized Google Drive account."><figcaption>Database export, encryption and cloud storage.</figcaption></figure>
+    </section>
+    <section class="detail-band" aria-labelledby="operation-title">
+      <div class="shell details-grid">
+        <div><p class="eyebrow">BACKUP OPERATIONS</p><h2 id="operation-title">A scheduled recovery copy.</h2></div>
+        <div class="detail-list">
+          <article><span class="item-number">01</span><div><h3>Export and encrypt</h3><p>The backup job exports the configured database, compresses it and encrypts the upload using rclone crypt.</p></div></article>
+          <article><span class="item-number">02</span><div><h3>Store in Google Drive</h3><p>Google authorization connects each backup server to the Drive account approved by its operator. The utility creates and manages its backup files and folders.</p></div></article>
+          <article><span class="item-number">03</span><div><h3>Retain and report</h3><p>The current schedule runs daily at 2:00 AM Myanmar time. Successful jobs apply a five-day backup retention rule and send status notifications through Telegram.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="shell support-section" aria-labelledby="support-title">
+      <div><p class="eyebrow">OPERATOR &amp; SUPPORT</p><h2 id="support-title">Questions about access or data?</h2><p>The operator manages the Google connection, backup retention and recovery. Google account owners can revoke access through their Google Account settings.</p></div>
+      <address><a href="mailto:clnfalam@gmail.com">clnfalam@gmail.com</a><span>App operator and privacy contact</span></address>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>radiusbackup</span><a href="./privacy/">Privacy policy</a><span>Updated December 11, 2026</span></div></footer>
+</body>
+</html>
