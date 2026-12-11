@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="110" viewBox="0 0 350 110" role="img" aria-label="Database to encryption to Google Drive">
+  <g fill="none" stroke="#bdd0d5" stroke-width="1.5"><path d="M81 36h62m65 0h62"/><path d="m138 31 5 5-5 5m127-10 5 5-5 5"/></g>
+  <g fill="none" stroke="#08786d" stroke-width="2"><ellipse cx="46" cy="23" rx="17" ry="6"/><path d="M29 23v25c0 4 8 7 17 7s17-3 17-7V23M29 36c0 4 8 7 17 7s17-3 17-7"/></g>
+  <g fill="none" stroke="#23678b" stroke-width="2"><rect x="161" y="32" width="28" height="24" rx="3"/><path d="M166 32V24a9 9 0 0 1 18 0v8M175 41v7"/></g>
+  <g fill="none" stroke="#a36524" stroke-width="2"><path d="M283 25h13l8 8h26v23h-47z"/><path d="m299 45 7-7 7 7m-7-7v12"/></g>
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#20343b" text-anchor="middle"><text x="46" y="80">Database</text><text x="175" y="80">Encryption</text><text x="306" y="80">Drive</text></g>
+  <g font-family="Arial, sans-serif" font-size="10" fill="#526368" text-anchor="middle"><text x="46" y="98">Source server</text><text x="175" y="98">rclone crypt</text><text x="306" y="98">Google account</text></g>
+</svg>
